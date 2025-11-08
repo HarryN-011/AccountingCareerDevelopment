@@ -1,0 +1,8 @@
+theme: minimal-mistakes-jekyll
+title: "Harry Newman | Commerce & Accounting Portfolio"
+author: Harry Newman
+description: "Documenting my transition into accounting and finance through study, projects, and volunteer experience."
+plugins:
+  - jekyll-include-cache
+  - jekyll-feed
+  - jekyll-seo-tag
